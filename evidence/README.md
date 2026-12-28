@@ -4,7 +4,6 @@
 `764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b`（23 个文件）；
 输入素材摘要：`e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0`（25 个文件）。
 该摘要按“相对路径 + 文件字节 SHA-256”计算；只在 `solution/` 或 `materials/` 内容变化时才需要重跑。
-本轮版本包含：skip link 不再改写 hash 路由、860px 断点严格化、tokens 补齐至 26 个颜色项；新增两条回归测试，测试总数为 38。
 
 环境：Python 3.14.0、pytest 9.2.0、Playwright 1.62.0、Playwright 管理的 Chromium；Windows。自动验收以 Chromium 为准。
 
