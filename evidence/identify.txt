@@ -1,0 +1,31 @@
+﻿{
+  "package": "clawhunt-8633-qiwan-homes",
+  "algorithm": "sha256",
+  "files": {
+    "brief": {
+      "path": "task/brief.md",
+      "sha256": "8a3fb03886851cfd9e9d83364ebb4cddd7643bad662aac50374d1f44d52ab71e"
+    },
+    "dom_contract": {
+      "path": "task/DOM_CONTRACT.md",
+      "sha256": "f5131ed76f3947163f1ab3bf969bc1364e7342e0471236138f16b1991285756e"
+    },
+    "listings": {
+      "path": "materials/data/listings.json",
+      "sha256": "b986df45160417c30817aae720f80b6041f5ab08836b6763aee67443eabc43d4"
+    },
+    "agents": {
+      "path": "materials/data/agents.json",
+      "sha256": "f9c7c5a38b7e3eb81ae614f7881247fe7a3142d2e5c92e9c276e08400c05d0a7"
+    },
+    "tokens": {
+      "path": "materials/design/tokens.json",
+      "sha256": "06baee593e9ff572bba877bac3e74996bbbf28bb7cdf433d1a0033cd0aa83f36"
+    },
+    "rubric": {
+      "path": "rubric.md",
+      "sha256": "1f2256ec9d28f636ff5d6769cc5240198a5c34bf4bbb92139f2e3c29ec30637c"
+    }
+  },
+  "key": "ffe2377361093df9dbfedb13f5654c62b8158574d7e49bc274c172155f587a38"
+}

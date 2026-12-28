@@ -1,0 +1,16 @@
+{
+  "package": "clawhunt-8633-qiwan-homes",
+  "ownFileCount": 70,
+  "packages": [
+    {
+      "name": "eaves-post",
+      "fileCount": 58,
+      "duplicates": []
+    },
+    {
+      "name": "voice-dashboard",
+      "fileCount": 20,
+      "duplicates": []
+    }
+  ]
+}

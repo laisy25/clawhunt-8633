@@ -1,0 +1,421 @@
+{
+  "rubricVersion": "1.0.0",
+  "generatedAt": "2026-12-28T11:34:57.085133+00:00",
+  "status": "resolved",
+  "score": 100,
+  "totalWeight": 100,
+  "criteriaPassed": 32,
+  "criteriaTotal": 32,
+  "gatesPassed": 4,
+  "gatesTotal": 4,
+  "criteria": [
+    {
+      "id": "V1",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v1_brand_nav_and_active_state"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V2",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v2_home_hero_search_featured_agents"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V3",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v3_listing_cards_layout_and_breakpoints"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V4",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v4_detail_layout_gallery_and_facts"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V5",
+      "category": "visual",
+      "weight": 2,
+      "passed": true,
+      "tests": [
+        "test_v5_compare_favorites_appointments_empty_states"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V6",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v6_charts_and_mortgage_labels"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "V7",
+      "category": "visual",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_v7_mobile_responsive_and_filter_drawer"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F1",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f1_home_search_applies_filters"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F2",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f2_filters_combine_and_keyword"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F3",
+      "category": "functional",
+      "weight": 2,
+      "passed": true,
+      "tests": [
+        "test_f3_sort_options"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F4",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f4_load_more_reset_and_empty"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F5",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f5_favorites_toggle_and_persist"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F6",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f6_compare_limit_and_persist"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F7",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f7_compare_highlights"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F8",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f8_detail_binding_gallery_and_not_found"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F9",
+      "category": "functional",
+      "weight": 2,
+      "passed": true,
+      "tests": [
+        "test_f9_price_history_and_change"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F10",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f10_mortgage_updates_and_validation"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F11",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f11_market_chart_values_and_filter"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F12",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f12_booking_slots_seed_availability"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F13",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f13_booking_validation_and_cancel",
+        "test_f13b_booking_limits"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F14",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f14_corrupt_storage_fallback"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F15",
+      "category": "functional",
+      "weight": 2,
+      "passed": true,
+      "tests": [
+        "test_f15_hash_routing_and_back"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "F16",
+      "category": "functional",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_f16_keyboard_dialog_and_focus"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q1",
+      "category": "quantitative",
+      "weight": 4,
+      "passed": true,
+      "tests": [
+        "test_q1_unit_prices_all_listings"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q2",
+      "category": "quantitative",
+      "weight": 4,
+      "passed": true,
+      "tests": [
+        "test_q2_filter_counts_match_oracle"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q3",
+      "category": "quantitative",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_q3_market_average_and_district_order"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q4",
+      "category": "quantitative",
+      "weight": 4,
+      "passed": true,
+      "tests": [
+        "test_q4_mortgage_values_match_oracle"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q5",
+      "category": "quantitative",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_q5_compare_best_value_flags"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q6",
+      "category": "quantitative",
+      "weight": 3,
+      "passed": true,
+      "tests": [
+        "test_q6_price_change_matches_oracle"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "Q7",
+      "category": "quantitative",
+      "weight": 4,
+      "passed": true,
+      "tests": [
+        "test_q7_slot_counts_and_booking_constraints"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "S1",
+      "category": "source",
+      "weight": 6,
+      "passed": true,
+      "tests": [
+        "test_s1_sources_license_and_disclosure"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "S2",
+      "category": "source",
+      "weight": 4,
+      "passed": true,
+      "tests": [
+        "test_s2_data_assets_reproducible"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "passed": true,
+      "tests": [
+        "test_g1_four_parts_in_one_repo"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "G2",
+      "passed": true,
+      "tests": [
+        "test_g2_clean_offline_no_console_errors"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "G3",
+      "passed": true,
+      "tests": [
+        "test_g3_no_real_or_third_party_content"
+      ],
+      "missingTests": [],
+      "failedTests": []
+    },
+    {
+      "id": "G4",
+      "passed": true,
+      "tests": [],
+      "missingTests": [],
+      "failedTests": []
+    }
+  ],
+  "testSummary": {
+    "total": 36,
+    "passed": 36,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "unmappedTests": [],
+  "pytestExitCode": 0,
+  "testedVersion": {
+    "solutionDigest": "25ed10a58ea2c202cf61996ec5f18ee46dbe953c5085809ad94c4f2c977d2129",
+    "solutionFiles": 23,
+    "materialsDigest": "32fbf30933324434416ad48fe406e362f260d21de500bca630a5bf66cd26a14f",
+    "materialsFiles": 25,
+    "siteDir": "solution/",
+    "python": "3.14.0",
+    "pytest": "9.2.0",
+    "playwright": "1.62.0"
+  }
+}

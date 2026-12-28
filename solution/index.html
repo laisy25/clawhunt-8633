@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="栖湾找房：房产中介二手房经纪网站演示。全部房源、人物、价格与日期均为虚构合成数据。">
+  <meta name="color-scheme" content="light">
+  <title>栖湾找房 · 把回家这件事，交给懂这座城的人</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2312263A'/%3E%3Cpath d='M14 34 32 17l18 17' fill='none' stroke='%23F7F3EC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 33v16h24V33' fill='none' stroke='%23F7F3EC' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M28 49V39h8v10' fill='none' stroke='%23D8A657' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" data-testid="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" data-testid="brand" aria-label="栖湾找房首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40">
+            <rect width="40" height="40" rx="12" fill="#12263A"/>
+            <path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#F7F3EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11.5 20v9.5h17V20" fill="none" stroke="#F7F3EC" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M17 29.5V23h6v6.5" fill="none" stroke="#D8A657" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">栖湾找房</span>
+          <span class="brand-tag">QIWAN HOMES</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#/" data-nav="home" data-testid="nav-home">首页</a>
+        <a href="#/listings" data-nav="listings" data-testid="nav-listings">找房</a>
+        <a href="#/compare" data-nav="compare" data-testid="nav-compare">对比<span class="nav-count" data-count-for="compare" hidden>0</span></a>
+        <a href="#/favorites" data-nav="favorites" data-testid="nav-favorites">收藏<span class="nav-count" data-count-for="favorites" hidden>0</span></a>
+        <a href="#/appointments" data-nav="appointments" data-testid="nav-appointments">预约</a>
+      </nav>
+
+      <a class="header-cta" href="#/appointments" data-testid="header-cta">预约看房</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="app" data-testid="app">
+      <p class="boot-note">正在打开栖湾找房…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">栖湾找房</span>
+        <p>把回家这件事，交给懂这座城的人。</p>
+      </div>
+      <p class="footer-note">
+        本网站为 Visual Coding 评测样例：全部房源、人物、价格、评分与日期均为虚构合成数据，仅用于界面与交互演示，不构成任何置业建议。
+      </p>
+      <p class="footer-meta">QIWAN HOMES · 合成演示题包 · 2026</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="移动端导航" data-testid="mobile-nav">
+    <a href="#/" data-nav="home" data-testid="mobile-nav-home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10.5V20h11v-9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+      <span>首页</span>
+    </a>
+    <a href="#/listings" data-nav="listings" data-testid="mobile-nav-listings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <span>找房</span>
+    </a>
+    <a href="#/compare" data-nav="compare" data-testid="mobile-nav-compare">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7v12H4zM13 6h7v12h-7z"/></svg>
+      <span>对比<span class="nav-count" data-count-for="compare-mobile" hidden>0</span></span>
+    </a>
+    <a href="#/favorites" data-nav="favorites" data-testid="mobile-nav-favorites">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+      <span>收藏<span class="nav-count" data-count-for="favorites-mobile" hidden>0</span></span>
+    </a>
+    <a href="#/appointments" data-nav="appointments" data-testid="mobile-nav-appointments">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M8 3.5v4M16 3.5v4M3.5 10h17"/></svg>
+      <span>预约</span>
+    </a>
+  </nav>
+
+  <div id="compare-tray-container" data-testid="compare-tray-container"></div>
+
+  <dialog id="booking-dialog" class="modal" data-testid="booking-dialog" aria-labelledby="booking-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">VIEWING</p>
+          <h2 id="booking-title">预约看房</h2>
+        </div>
+        <button type="button" class="icon-btn" data-action="close-booking" data-testid="booking-close" aria-label="关闭预约对话框">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <form id="booking-form" data-testid="booking-form" novalidate>
+        <label class="field" for="booking-listing">
+          <span>选择房源</span>
+          <select id="booking-listing" data-testid="booking-listing" data-booking-listing></select>
+        </label>
+        <fieldset class="field booking-slots-field">
+          <legend>可预约时段</legend>
+          <div id="booking-slots" class="slot-grid" data-testid="booking-slots"></div>
+          <p class="field-hint" id="booking-slot-hint">请选择一个时段；已约满的时段不可选。</p>
+        </fieldset>
+        <div class="form-grid">
+          <label class="field" for="booking-name">
+            <span>姓名</span>
+            <input id="booking-name" data-testid="booking-name" name="name" type="text" autocomplete="name" maxlength="20" required aria-describedby="booking-error">
+          </label>
+          <label class="field" for="booking-phone">
+            <span>手机号</span>
+            <input id="booking-phone" data-testid="booking-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" required aria-describedby="booking-error">
+          </label>
+        </div>
+        <label class="field" for="booking-note">
+          <span>备注（选填，最多 100 字）</span>
+          <textarea id="booking-note" data-testid="booking-note" name="note" rows="2" maxlength="100"></textarea>
+        </label>
+        <p class="form-error" id="booking-error" data-testid="booking-error" role="alert" hidden></p>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost" data-action="close-booking">取消</button>
+          <button type="submit" class="btn btn-primary" data-testid="booking-submit">确认预约</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" data-testid="toast" hidden></div>
+
+  <script src="data/listings.js"></script>
+  <script src="data/agents.js"></script>
+  <script src="src/util.js"></script>
+  <script src="src/query.js"></script>
+  <script src="src/store.js"></script>
+  <script src="src/components.js"></script>
+  <script src="src/views.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+﻿{
+  "count": 36,
+  "market": {
+    "listingCount": 36,
+    "avgUnitPrice": 42572,
+    "districts": [
+      {
+        "district": "观海街道",
+        "count": 6,
+        "avgUnitPrice": 59466
+      },
+      {
+        "district": "梧桐里",
+        "count": 6,
+        "avgUnitPrice": 50365
+      },
+      {
+        "district": "栖湾新区",
+        "count": 6,
+        "avgUnitPrice": 46065
+      },
+      {
+        "district": "北岸新城",
+        "count": 6,
+        "avgUnitPrice": 36046
+      },
+      {
+        "district": "栖河东岸",
+        "count": 6,
+        "avgUnitPrice": 35229
+      },
+      {
+        "district": "老城厢",
+        "count": 6,
+        "avgUnitPrice": 23956
+      }
+    ]
+  },
+  "scenarios": {
+    "district-qixian": {
+      "filters": {
+        "district": "栖湾新区"
+      },
+      "count": 6,
+      "ids": [
+        "QW-001",
+        "QW-005",
+        "QW-002",
+        "QW-006",
+        "QW-004",
+        "QW-003"
+      ],
+      "sortedLatest": [
+        "QW-001",
+        "QW-005",
+        "QW-002",
+        "QW-006",
+        "QW-004",
+        "QW-003"
+      ]
+    },
+    "rooms-3-price-500": {
+      "filters": {
+        "rooms": 3,
+        "price_max": 500
+      },
+      "count": 8,
+      "ids": [
+        "QW-017",
+        "QW-018",
+        "QW-030",
+        "QW-028",
+        "QW-004",
+        "QW-029",
+        "QW-034",
+        "QW-035"
+      ],
+      "sortedLatest": [
+        "QW-017",
+        "QW-018",
+        "QW-030",
+        "QW-028",
+        "QW-004",
+        "QW-029",
+        "QW-034",
+        "QW-035"
+      ]
+    },
+    "tag-metro-school": {
+      "filters": {
+        "tags": [
+          "近地铁",
+          "学区房"
+        ]
+      },
+      "count": 1,
+      "ids": [
+        "QW-024"
+      ],
+      "sortedLatest": [
+        "QW-024"
+      ]
+    },
+    "keyword-lanting": {
+      "filters": {
+        "keyword": "澜庭"
+      },
+      "count": 3,
+      "ids": [
+        "QW-001",
+        "QW-002",
+        "QW-003"
+      ],
+      "sortedLatest": [
+        "QW-001",
+        "QW-002",
+        "QW-003"
+      ]
+    },
+    "combined": {
+      "filters": {
+        "district": "北岸新城",
+        "rooms": 2,
+        "price_max": 300,
+        "area_min": 75
+      },
+      "count": 3,
+      "ids": [
+        "QW-016",
+        "QW-014",
+        "QW-015"
+      ],
+      "sortedLatest": [
+        "QW-016",
+        "QW-014",
+        "QW-015"
+      ]
+    },
+    "tag-metro": {
+      "filters": {
+        "tags": [
+          "近地铁"
+        ]
+      },
+      "count": 15,
+      "ids": [
+        "QW-001",
+        "QW-019",
+        "QW-036",
+        "QW-020",
+        "QW-005",
+        "QW-002",
+        "QW-006",
+        "QW-034",
+        "QW-035",
+        "QW-031",
+        "QW-003",
+        "QW-024",
+        "QW-014",
+        "QW-013",
+        "QW-015"
+      ],
+      "sortedLatest": [
+        "QW-001",
+        "QW-019",
+        "QW-036",
+        "QW-020",
+        "QW-005",
+        "QW-002",
+        "QW-006",
+        "QW-034",
+        "QW-035",
+        "QW-031",
+        "QW-003",
+        "QW-024",
+        "QW-014",
+        "QW-013",
+        "QW-015"
+      ]
+    },
+    "price-under-300": {
+      "filters": {
+        "price_max": 300
+      },
+      "count": 13,
+      "ids": [
+        "QW-026",
+        "QW-001",
+        "QW-033",
+        "QW-025",
+        "QW-016",
+        "QW-034",
+        "QW-035",
+        "QW-031",
+        "QW-027",
+        "QW-032",
+        "QW-014",
+        "QW-013",
+        "QW-015"
+      ],
+      "sortedLatest": [
+        "QW-026",
+        "QW-001",
+        "QW-033",
+        "QW-025",
+        "QW-016",
+        "QW-034",
+        "QW-035",
+        "QW-031",
+        "QW-027",
+        "QW-032",
+        "QW-014",
+        "QW-013",
+        "QW-015"
+      ]
+    },
+    "area-over-120": {
+      "filters": {
+        "area_min": 120
+      },
+      "count": 7,
+      "ids": [
+        "QW-036",
+        "QW-022",
+        "QW-012",
+        "QW-006",
+        "QW-034",
+        "QW-010",
+        "QW-024"
+      ],
+      "sortedLatest": [
+        "QW-036",
+        "QW-022",
+        "QW-012",
+        "QW-006",
+        "QW-034",
+        "QW-010",
+        "QW-024"
+      ]
+    },
+    "rooms-4": {
+      "filters": {
+        "rooms": 4
+      },
+      "count": 4,
+      "ids": [
+        "QW-036",
+        "QW-012",
+        "QW-006",
+        "QW-024"
+      ],
+      "sortedLatest": [
+        "QW-036",
+        "QW-012",
+        "QW-006",
+        "QW-024"
+      ]
+    },
+    "price-300-500-room-3": {
+      "filters": {
+        "rooms": 3,
+        "price_min": 300,
+        "price_max": 500
+      },
+      "count": 6,
+      "ids": [
+        "QW-017",
+        "QW-018",
+        "QW-030",
+        "QW-028",
+        "QW-004",
+        "QW-029"
+      ],
+      "sortedLatest": [
+        "QW-017",
+        "QW-018",
+        "QW-030",
+        "QW-028",
+        "QW-004",
+        "QW-029"
+      ]
+    }
+  },
+  "sortExamples": {
+    "latest": [
+      "QW-023",
+      "QW-026",
+      "QW-001",
+      "QW-033",
+      "QW-019",
+      "QW-021",
+      "QW-036",
+      "QW-022"
+    ],
+    "price_asc": [
+      "QW-031",
+      "QW-033",
+      "QW-032",
+      "QW-025",
+      "QW-013",
+      "QW-001",
+      "QW-035",
+      "QW-015"
+    ],
+    "price_desc": [
+      "QW-012",
+      "QW-011",
+      "QW-024",
+      "QW-006",
+      "QW-010",
+      "QW-023",
+      "QW-009",
+      "QW-008"
+    ],
+    "unit_asc": [
+      "QW-033",
+      "QW-034",
+      "QW-032",
+      "QW-035",
+      "QW-036",
+      "QW-031",
+      "QW-015",
+      "QW-030"
+    ],
+    "unit_desc": [
+      "QW-007",
+      "QW-011",
+      "QW-008",
+      "QW-019",
+      "QW-020",
+      "QW-012",
+      "QW-023",
+      "QW-010"
+    ],
+    "area_desc": [
+      "QW-012",
+      "QW-036",
+      "QW-006",
+      "QW-024",
+      "QW-034",
+      "QW-010",
+      "QW-022",
+      "QW-009"
+    ]
+  },
+  "sampleUnitPrices": {
+    "QW-001": 49794,
+    "QW-002": 44778,
+    "QW-003": 41816
+  },
+  "sampleMortgage": {
+    "QW-001-default": {
+      "downPaymentYuan": 726000.0,
+      "loanYuan": 1694000.0,
+      "monthlyPayment": 7233.66,
+      "totalInterest": 910116.81,
+      "totalPayment": 2604116.81,
+      "months": 360
+    },
+    "QW-010-40pct-20y-3.1": {
+      "downPaymentYuan": 2628000.0,
+      "loanYuan": 3942000.0,
+      "monthlyPayment": 22060.1,
+      "totalInterest": 1352423.54,
+      "totalPayment": 5294423.54,
+      "months": 240
+    }
+  },
+  "samplePriceChange": {
+    "QW-001": 6.1,
+    "QW-002": -3.7,
+    "QW-003": 5.8
+  },
+  "slots": {
+    "QW-001": {
+      "total": 4,
+      "available": 3,
+      "booked": 1
+    },
+    "QW-002": {
+      "total": 4,
+      "available": 3,
+      "booked": 1
+    },
+    "QW-003": {
+      "total": 4,
+      "available": 3,
+      "booked": 1
+    }
+  }
+}

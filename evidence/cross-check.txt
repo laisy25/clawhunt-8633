@@ -1,0 +1,9 @@
+栖湾找房（ClawHunt #8633）逐文件内容比对
+算法：文件字节 SHA-256；排除 .git / __pycache__ / .pytest_cache / evidence / _dedup / 许可证文本 / SHA256SUMS。
+本包（70 个文件）
+
+其它包：eaves-post（58 个文件）
+相同内容文件：0
+
+其它包：voice-dashboard（20 个文件）
+相同内容文件：0
