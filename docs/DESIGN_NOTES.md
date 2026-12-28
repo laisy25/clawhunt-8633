@@ -26,7 +26,7 @@
 
 ## 验证结构与证据
 
-- 参考测试：`tests/test_site.py`，38 条（35 条覆盖 32 条 rubric，其中 F13/F16/V7 各多一条；3 条覆盖三道可测闸门）。
+- 参考测试：`tests/test_site.py`，39 条（36 条覆盖 32 条 rubric，其中 F13 2 条、F16 3 条、V7 2 条；3 条覆盖三道可测闸门）。
 - 计分：`verifier/run_verifier.py` 读取 JUnit，按 `verifier/rubric_map.json` 计算 32 条权重与 4 道闸门；G4 由 F/Q 全量通过计算。
 - 干净环境：`scripts/clean_run.py` 复制 `solution/` 到临时目录后重跑整套测试。
 - 数值证据：`verifier/oracle.py --out evidence/oracle.json`。

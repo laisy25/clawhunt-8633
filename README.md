@@ -45,9 +45,9 @@ sha256sum -c materials/SHA256SUMS     # Windows 可用 Python 脚本或参考 te
 
 ## 本次验证摘要（2026-12-28）
 
-- `pytest -q tests/test_site.py`：**38/38 passed**；`clean_run.py` 将 `solution/` 复制到临时目录后 **38/38 passed**（CLEAN RUN PASS）。
+- `pytest -q tests/test_site.py`：**39/39 passed**；`clean_run.py` 将 `solution/` 复制到临时目录后 **39/39 passed**（CLEAN RUN PASS）。
 - `verifier/run_verifier.py`：**100/100**，32/32 条判据、4/4 道闸门，status **resolved**。
-- 被测版本：`solution` 内容摘要 `764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b`（23 个文件）；`materials` 摘要 `e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0`（25 个文件）。摘要只随代码/素材内容变化，不随日志增改。
+- 被测版本：`solution` 内容摘要 `2246eee6505f247dfd689857c0459dada61fa40cb26403fee6731f02899c61d7`（23 个文件）；`materials` 摘要 `e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0`（25 个文件）。摘要只随代码/素材内容变化，不随日志增改。
 - 工具：Python 3.14.0、pytest 9.2.0、Playwright 1.62.0、Chromium。
 - 去重：对公开团队题包 #9836、#10718 的逐文件字节比对，相同内容文件 **0**（范围见 `evidence/cross-check.txt`）；平台全量查重由平台执行。
 - 最终 git 提交号不写入仓库；在中控交付说明中给出。
@@ -87,7 +87,7 @@ materials/       输入数据、插画、设计 token、视觉规范、参考截
 solution/        可运行参考站（数据/插画同步自 materials）
 rubric.md        32 条二值 rubric + 4 道阻断闸门
 verifier/        独立 oracle、rubric 映射、计分器
-tests/           Playwright 端到端与复算比对（38 条测试）
+tests/           Playwright 端到端与复算比对（39 条测试）
 scripts/         干净环境复跑、数据同步、跨包去重、截图/哈希辅助
 evidence/        测试原始输出、rubric 计分、oracle、截图、指纹、去重、干净环境
 SOURCES.md       来源、制作方式、权利、披露

@@ -1,6 +1,6 @@
 {
   "rubricVersion": "1.0.0",
-  "generatedAt": "2026-12-28T11:56:39.421786+00:00",
+  "generatedAt": "2026-12-28T12:30:36.590084+00:00",
   "status": "resolved",
   "score": 100,
   "totalWeight": 100,
@@ -260,6 +260,7 @@
       "passed": true,
       "tests": [
         "test_f16_skip_link_focuses_main_without_changing_route",
+        "test_f16_booking_success_restores_focus_after_rerender",
         "test_f16_keyboard_dialog_and_focus"
       ],
       "missingTests": [],
@@ -402,8 +403,8 @@
     }
   ],
   "testSummary": {
-    "total": 38,
-    "passed": 38,
+    "total": 39,
+    "passed": 39,
     "failed": 0,
     "error": 0,
     "skipped": 0
@@ -411,7 +412,7 @@
   "unmappedTests": [],
   "pytestExitCode": 0,
   "testedVersion": {
-    "solutionDigest": "764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b",
+    "solutionDigest": "2246eee6505f247dfd689857c0459dada61fa40cb26403fee6731f02899c61d7",
     "solutionFiles": 23,
     "materialsDigest": "e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0",
     "materialsFiles": 25,

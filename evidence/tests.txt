@@ -1,5 +1,5 @@
 $ python -m pytest -q tests/test_site.py --junitxml evidence/junit.xml -ra
 
-......................................                                   [100%]
-38 passed in 35.39s
+.......................................                                  [100%]
+39 passed in 36.76s
 

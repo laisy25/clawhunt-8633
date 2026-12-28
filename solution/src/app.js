@@ -14,6 +14,7 @@
   let toastTimer = null;
   let drawerReturnFocus = null;
   let lastDialogTrigger = null;
+  let lastDialogTriggerSelector = '';
 
   function $(selector, root) {
     return (root || document).querySelector(selector);
@@ -312,6 +313,18 @@
     }
   }
 
+  function triggerSelector(element) {
+    if (!element) return '';
+    if (element.dataset && element.dataset.testid) {
+      return '[data-testid="' + element.dataset.testid + '"]';
+    }
+    if (element.id) return '#' + element.id;
+    if (element.dataset && element.dataset.action === 'book') {
+      return '[data-testid="appointment-open"]';
+    }
+    return '';
+  }
+
   function openBooking(listingId) {
     const dialog = $('#booking-dialog');
     const select = $('#booking-listing');
@@ -331,6 +344,7 @@
     clearBookingError();
     renderBookingSlots();
     lastDialogTrigger = document.activeElement;
+    lastDialogTriggerSelector = triggerSelector(lastDialogTrigger);
     dialog.showModal();
     select.focus();
   }
@@ -379,6 +393,14 @@
     showToast('预约成功，已保存到“我的预约”。');
     if (currentRoute.name === 'appointments') {
       renderCurrent({ scroll: false, focus: false });
+      window.setTimeout(function () {
+        const trigger = $('[data-testid="appointment-open"]');
+        if (trigger) trigger.focus({ preventScroll: true });
+        else {
+          const main = $('#main');
+          if (main) main.focus({ preventScroll: true });
+        }
+      }, 0);
     }
   }
 
@@ -670,13 +692,20 @@
     const dialog = $('#booking-dialog');
     if (dialog) {
       dialog.addEventListener('close', function () {
+        let restore = null;
         if (lastDialogTrigger && lastDialogTrigger.isConnected) {
-          lastDialogTrigger.focus({ preventScroll: true });
+          restore = lastDialogTrigger;
+        } else if (lastDialogTriggerSelector) {
+          restore = document.querySelector(lastDialogTriggerSelector);
+        }
+        if (restore) {
+          restore.focus({ preventScroll: true });
         } else {
           const main = $('#main');
           if (main) main.focus({ preventScroll: true });
         }
         lastDialogTrigger = null;
+        lastDialogTriggerSelector = '';
       });
       dialog.addEventListener('click', function (event) {
         if (event.target === dialog) dialog.close();

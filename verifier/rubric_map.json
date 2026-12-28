@@ -24,7 +24,7 @@
     { "id": "F13", "category": "functional", "weight": 3, "tests": ["test_f13_booking_validation_and_cancel", "test_f13b_booking_limits"] },
     { "id": "F14", "category": "functional", "weight": 3, "tests": ["test_f14_corrupt_storage_fallback"] },
     { "id": "F15", "category": "functional", "weight": 2, "tests": ["test_f15_hash_routing_and_back"] },
-    { "id": "F16", "category": "functional", "weight": 3, "tests": ["test_f16_skip_link_focuses_main_without_changing_route", "test_f16_keyboard_dialog_and_focus"] },
+    { "id": "F16", "category": "functional", "weight": 3, "tests": ["test_f16_skip_link_focuses_main_without_changing_route", "test_f16_booking_success_restores_focus_after_rerender", "test_f16_keyboard_dialog_and_focus"] },
     { "id": "Q1", "category": "quantitative", "weight": 4, "tests": ["test_q1_unit_prices_all_listings"] },
     { "id": "Q2", "category": "quantitative", "weight": 4, "tests": ["test_q2_filter_counts_match_oracle"] },
     { "id": "Q3", "category": "quantitative", "weight": 3, "tests": ["test_q3_market_average_and_district_order"] },

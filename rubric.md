@@ -12,7 +12,7 @@
 - **V4｜3 分｜详情首屏**。是：1440px 详情页图库在左、白色信息面板在右；1 张大图 + 3 个缩略图；标题、总价、单价、关键参数、预约/收藏/对比按钮可见。否：只有单列、缩略图少于 3、或缺少单价/关键参数/任一动作。检查：`test_v4_detail_layout_gallery_and_facts`。反例：把详情做成只有大图的 landing page。
 - **V5｜2 分｜空状态**。是：对比、收藏、预约在无数据时都显示带解释和出口的 `.empty-state`；对应 `compare-empty`、`favorites-empty`、`appointments-empty` 可见。否：空页面、只显示“暂无数据”、或无返回入口。检查：`test_v5_compare_favorites_appointments_empty_states`。反例：空收藏夹显示一张空白网格。
 - **V6｜3 分｜数据可视化与试算标注**。是：区域行情有 6 条可点击条形（`.market-row` / `.market-track`）；详情有 4 个数据点的折线（`.spark-dot`）和 `role="img"`；房贷卡片有字段标签、金额、说明。否：图表缺失/无标签、数据点不是 4 个、或房贷只有一个“月供”数字。检查：`test_v6_charts_and_mortgage_labels`。反例：用静态截图冒充行情图，或折线只画 3 个点。
-- **V7｜3 分｜移动端与筛选抽屉**。是：860px 时顶部导航仍可见、底部导航隐藏；859px 起才切换为底部五项导航、卡片单列；390×844 下无页面级横向滚动；“筛选”打开 `#filters.is-open`，遮罩可见，`body` 不滚动；Esc 关闭并把焦点还给“筛选”；底部导航点击高度 ≥44px。再测 320px 无横向溢出。否：边界宽度行为与 `<860px` 不符、任一视口横向溢出、抽屉不能关、焦点不归还、或触控区过小。检查：`test_v7_breakpoint_boundary`、`test_v7_mobile_responsive_and_filter_drawer`。反例：390px 下筛选侧栏仍挤在页面左侧造成横向滚动。
+- **V7｜3 分｜移动端与筛选抽屉**。是：860px 时顶部导航仍可见、底部导航隐藏；859px 起切换为底部五项导航；卡片列数遵循 640/1200 断点（859/860px 为两列，<640px 才单列）；390×844 下无页面级横向滚动；“筛选”打开 `#filters.is-open`，遮罩可见，`body` 不滚动；Esc 关闭并把焦点还给“筛选”；底部导航点击高度 ≥44px。再测 320px 无横向溢出。否：边界宽度行为与 `<860px` 不符、任一视口横向溢出、抽屉不能关、焦点不归还、或触控区过小。检查：`test_v7_breakpoint_boundary`、`test_v7_mobile_responsive_and_filter_drawer`。反例：390px 下筛选侧栏仍挤在页面左侧造成横向滚动。
 
 ## 功能（F1–F16，共 45 分）
 
@@ -31,7 +31,7 @@
 - **F13｜3 分｜预约校验、取消与上限**。是：不选时段/姓名过短/手机号非法分别被对应文案拦住；合法提交后对话框关闭、toast 含“预约成功”、预约页出现 1 条、刷新保留；取消后显示空状态、原时段恢复；第 4 条预约被“最多保留 3 条”拦住；同一房源已有预约时提示含“已有有效预约”且该房源时段不可选。否：任一校验缺失、取消不释放、可超过 3 条、或同房源可重复预约。检查：`test_f13_booking_validation_and_cancel`、`test_f13b_booking_limits`。
 - **F14｜3 分｜存储损坏回退**。是：把三个 localStorage 键写成非法 JSON 后刷新，首页正常、收藏/对比/预约页均为空状态，且无 pageerror。否：页面白屏、请求永久卡住、或抛异常。检查：`test_f14_corrupt_storage_fallback`。
 - **F15｜2 分｜hash 路由与历史**。是：首页 → 找房 → 详情 → 后退回找房 → 再后退回首页；直接打开 `#/listing/QW-001` 可显示详情；未知路由和 QW-999 都显示未找到。否：刷新/后退丢视图、未知路由空白、或详情只能用点击进入。检查：`test_f15_hash_routing_and_back`。
-- **F16｜3 分｜键盘与焦点**。是：键盘 Enter 打开预约对话框，Esc 关闭后焦点回到 `detail-book`；键盘 Enter 可切换收藏 `aria-pressed`；toast 具备 `aria-live="polite"`；激活“跳到主要内容”后焦点落到 `#main` 且 hash 路由不被改写。否：只能鼠标操作、Esc 不关、焦点丢失，或 skip link 跳到“未找到”/改坏路由。检查：`test_f16_skip_link_focuses_main_without_changing_route`、`test_f16_keyboard_dialog_and_focus`。
+- **F16｜3 分｜键盘与焦点**。是：键盘 Enter 打开预约对话框，Esc 关闭后焦点回到 `detail-book`；键盘 Enter 可切换收藏 `aria-pressed`；toast 具备 `aria-live="polite"`；激活“跳到主要内容”后焦点落到 `#main` 且 hash 路由不被改写；从预约页用键盘成功预约并重渲染后焦点回到“新增预约”按钮。否：只能鼠标操作、Esc 不关、焦点丢失、成功预约后焦点落到 `BODY`，或 skip link 跳到“未找到”/改坏路由。检查：`test_f16_skip_link_focuses_main_without_changing_route`、`test_f16_booking_success_restores_focus_after_rerender`、`test_f16_keyboard_dialog_and_focus`。
 
 ## 定量（Q1–Q7，共 25 分）
 

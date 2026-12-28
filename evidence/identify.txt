@@ -24,8 +24,8 @@
     },
     "rubric": {
       "path": "rubric.md",
-      "sha256": "699a4f110646849fff9e24ebaae5ac9d6c98401df970f80168b74551a288f9f7"
+      "sha256": "ad4f5df435894e01be2c5e6f1e8ff3236d992e2d80218ea7a7f7c19dec0affa3"
     }
   },
-  "key": "26d8dccbd63326044a9c40cb7c5d4954d38527c79a0ee3cd9aeda396a6866e83"
+  "key": "eae13da79867222f0a8d83bd74a51af16aeda29d931852b64b9c88a8b4a381f6"
 }

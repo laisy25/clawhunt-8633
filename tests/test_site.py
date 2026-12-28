@@ -216,10 +216,13 @@ def test_v7_breakpoint_boundary(page, base_url):
     goto_listings(page, base_url)
     expect(page.locator(".site-nav")).to_be_visible()
     expect(page.locator('[data-testid="mobile-nav"]')).to_be_hidden()
+    grid = page.locator('[data-testid="listing-grid"]')
+    assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 2
     page.set_viewport_size({"width": 859, "height": 900})
     page.wait_for_timeout(100)
     expect(page.locator(".site-nav")).to_be_hidden()
     expect(page.locator('[data-testid="mobile-nav"]')).to_be_visible()
+    assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 2
 
 
 def test_v7_mobile_responsive_and_filter_drawer(page, base_url):
@@ -590,6 +593,23 @@ def test_f16_skip_link_focuses_main_without_changing_route(page, base_url):
     assert page.url.endswith("#/listings")
     expect(page.locator('[data-testid="result-count"]')).to_be_visible()
     expect(page.locator('[data-testid="not-found"]')).to_have_count(0)
+
+
+def test_f16_booking_success_restores_focus_after_rerender(page, base_url):
+    page.goto(base_url + "#/appointments")
+    page.wait_for_selector('[data-testid="appointments-empty"]')
+    trigger = page.locator('[data-testid="appointment-open"]')
+    trigger.focus()
+    page.keyboard.press("Enter")
+    page.wait_for_function("document.querySelector('#booking-dialog').open")
+    fill_booking(page, name="键盘预约", phone="13900000000")
+    page.locator('[data-testid="booking-submit"]').focus()
+    page.keyboard.press("Enter")
+    page.wait_for_selector('[data-testid="appointments-list"]')
+    expect(page.locator('[data-testid="appointment-card"]')).to_have_count(1)
+    page.wait_for_function(
+        "document.activeElement && document.activeElement.dataset.testid === 'appointment-open'"
+    )
 
 
 def test_f16_keyboard_dialog_and_focus(page, base_url):

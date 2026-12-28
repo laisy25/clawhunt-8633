@@ -1,9 +1,9 @@
 栖湾找房 · 干净环境复跑
-time: 2026-12-28T11:57:28.075417+00:00
+time: 2026-12-28T12:31:25.913153+00:00
 command: QIWAN_SITE_DIR=<temp>/solution python -m pytest -q tests/test_site.py
-temporary solution digest: 764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b
+temporary solution digest: 2246eee6505f247dfd689857c0459dada61fa40cb26403fee6731f02899c61d7
 exit code: 0
 
-......................................                                   [100%]
-38 passed in 35.98s
+.......................................                                  [100%]
+39 passed in 34.58s
 
