@@ -20,12 +20,12 @@
     },
     "tokens": {
       "path": "materials/design/tokens.json",
-      "sha256": "06baee593e9ff572bba877bac3e74996bbbf28bb7cdf433d1a0033cd0aa83f36"
+      "sha256": "5f7adc13506b4ef24dbcb950f96fdf04c7dfccf10d1fc92fedf69e6cfbf04a93"
     },
     "rubric": {
       "path": "rubric.md",
-      "sha256": "1f2256ec9d28f636ff5d6769cc5240198a5c34bf4bbb92139f2e3c29ec30637c"
+      "sha256": "699a4f110646849fff9e24ebaae5ac9d6c98401df970f80168b74551a288f9f7"
     }
   },
-  "key": "ffe2377361093df9dbfedb13f5654c62b8158574d7e49bc274c172155f587a38"
+  "key": "26d8dccbd63326044a9c40cb7c5d4954d38527c79a0ee3cd9aeda396a6866e83"
 }

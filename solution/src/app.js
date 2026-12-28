@@ -493,6 +493,13 @@
   }
 
   function onClick(event) {
+    const skipLink = event.target.closest('.skip-link');
+    if (skipLink) {
+      event.preventDefault();
+      const main = $('#main');
+      if (main) main.focus({ preventScroll: false });
+      return;
+    }
     const galleryButton = event.target.closest('[data-action="gallery"]');
     if (galleryButton) {
       const main = $('[data-testid="detail-gallery-main"]');

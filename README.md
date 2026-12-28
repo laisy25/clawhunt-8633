@@ -13,7 +13,7 @@
 | 验收要求的四部分 | 位置 | 内容 |
 | --- | --- | --- |
 | 1. 原始需求（含多轮演进） | `task/` | `brief.md`（最终口径）、`feedback/round-1.md`、`feedback/round-2.md`、`DOM_CONTRACT.md` |
-| 2. 输入素材 | `materials/` | 36 条合成房源、4 位顾问、12 张 SVG、24 色 tokens、视觉规范、4 张参考截图、固定种子生成器、SHA256SUMS |
+| 2. 输入素材 | `materials/` | 36 条合成房源、4 位顾问、12 张 SVG、26 色 tokens、视觉规范、4 张参考截图、固定种子生成器、SHA256SUMS |
 | 3. 参考成品 + 构建说明 | `solution/` | `index.html` + CSS + 6 个原生 JS 模块 + 数据/插画；`README.md` 写启动、口径和边界；无需构建 |
 | 4. 验收 rubric | `rubric.md`、`verifier/`、`tests/` | 32 条二值判据（V7/F16/Q7/S2）+ 4 道阻断闸门；独立 Python oracle + Playwright 端到端 |
 
@@ -45,9 +45,9 @@ sha256sum -c materials/SHA256SUMS     # Windows 可用 Python 脚本或参考 te
 
 ## 本次验证摘要（2026-12-28）
 
-- `pytest -q tests/test_site.py`：**36/36 passed**；`clean_run.py` 将 `solution/` 复制到临时目录后 **36/36 passed**（CLEAN RUN PASS）。
+- `pytest -q tests/test_site.py`：**38/38 passed**；`clean_run.py` 将 `solution/` 复制到临时目录后 **38/38 passed**（CLEAN RUN PASS）。
 - `verifier/run_verifier.py`：**100/100**，32/32 条判据、4/4 道闸门，status **resolved**。
-- 被测版本：`solution` 内容摘要 `25ed10a5…f2c977d2129`（23 个文件）；`materials` 摘要 `32fbf309…cd26a14f`（25 个文件）。摘要只随代码/素材内容变化，不随日志增改。
+- 被测版本：`solution` 内容摘要 `764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b`（23 个文件）；`materials` 摘要 `e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0`（25 个文件）。摘要只随代码/素材内容变化，不随日志增改。
 - 工具：Python 3.14.0、pytest 9.2.0、Playwright 1.62.0、Chromium。
 - 去重：对公开团队题包 #9836、#10718 的逐文件字节比对，相同内容文件 **0**（范围见 `evidence/cross-check.txt`）；平台全量查重由平台执行。
 - 最终 git 提交号不写入仓库；在中控交付说明中给出。
@@ -87,7 +87,7 @@ materials/       输入数据、插画、设计 token、视觉规范、参考截
 solution/        可运行参考站（数据/插画同步自 materials）
 rubric.md        32 条二值 rubric + 4 道阻断闸门
 verifier/        独立 oracle、rubric 映射、计分器
-tests/           Playwright 端到端与复算比对（36 条测试）
+tests/           Playwright 端到端与复算比对（38 条测试）
 scripts/         干净环境复跑、数据同步、跨包去重、截图/哈希辅助
 evidence/        测试原始输出、rubric 计分、oracle、截图、指纹、去重、干净环境
 SOURCES.md       来源、制作方式、权利、披露

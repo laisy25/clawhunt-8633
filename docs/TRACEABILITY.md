@@ -11,8 +11,8 @@
 | 行情加权均价与点击筛选 | `query.js` marketOverview、`components.js` marketRows | V6、F11、Q3 | `test_f11…`、`test_q3…` |
 | localStorage 持久化与损坏回退 | `store.js` | F5、F6、F14 | `test_f5…`、`test_f6…`、`test_f14…` |
 | hash 路由与历史 | `app.js` parseRoute/renderCurrent | F15 | `test_f15…` |
-| 键盘、焦点、对话框 | `app.js` openBooking/dialog、`styles.css` | V7、F16 | `test_v7…`、`test_f16…` |
-| 移动底部导航、抽屉 | `index.html` mobile-nav、`views.js` filters、`app.js` openFilters/closeFilters | V7 | `test_v7…` |
+| 键盘、焦点、对话框、skip link | `app.js` openBooking/dialog/onClick、`styles.css` | V7、F16 | `test_v7…`、`test_f16…` |
+| 移动底部导航、抽屉与 860px 边界 | `index.html` mobile-nav、`views.js` filters、`app.js` openFilters/closeFilters、`styles.css` | V7 | `test_v7_breakpoint_boundary`、`test_v7…` |
 | 数据/插画可重建 | `materials/generate_data.py`、`generate_assets.py` | S2 | `test_s2…` |
 | 来源、许可、披露 | `SOURCES.md`、`LICENSE`、`LICENSE-DOCS.md` | S1 | `test_s1…` |
 | 四部分同仓 | `task/`、`materials/`、`solution/`、`rubric.md` | G1 | `test_g1…` |

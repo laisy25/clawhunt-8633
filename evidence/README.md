@@ -1,9 +1,10 @@
 # 验证证据索引
 
 本次验证运行于 **2026-12-28**（UTC）。参考站被测版本：`solution` 内容 SHA-256
-`25ed10a58ea2c202cf61996ec5f18ee46dbe953c5085809ad94c4f2c977d2129`（23 个文件）；
-输入素材摘要：`32fbf30933324434416ad48fe406e362f260d21de500bca630a5bf66cd26a14f`（25 个文件）。
+`764c2f1e37cbbc41e1b9f6d33859507f851ec7d52ea0dc98355e159d4d0f647b`（23 个文件）；
+输入素材摘要：`e05f09fed6cdcc3dfa10e6e410945761f65d4e862cd2e7e0977608c22e128db0`（25 个文件）。
 该摘要按“相对路径 + 文件字节 SHA-256”计算；只在 `solution/` 或 `materials/` 内容变化时才需要重跑。
+本轮版本包含：skip link 不再改写 hash 路由、860px 断点严格化、tokens 补齐至 26 个颜色项；新增两条回归测试，测试总数为 38。
 
 环境：Python 3.14.0、pytest 9.2.0、Playwright 1.62.0、Playwright 管理的 Chromium；Windows。自动验收以 Chromium 为准。
 
@@ -11,9 +12,9 @@
 
 | 检查 | 结果 | 原始记录 |
 | --- | --- | --- |
-| 参考验收测试 | **36 passed** | `tests.txt`、`junit.xml` |
+| 参考验收测试 | **38 passed** | `tests.txt`、`junit.xml` |
 | rubric 计分 | **100/100**、32/32 条、4/4 闸门、status **resolved** | `verifier.json`、`verifier.txt` |
-| 干净环境复跑 | 复制 `solution/` 到临时目录后 **36 passed**，`CLEAN RUN PASS` | `clean-run.txt` |
+| 干净环境复跑 | 复制 `solution/` 到临时目录后 **38 passed**，`CLEAN RUN PASS` | `clean-run.txt` |
 | 独立 oracle | 固定样例单价、均价、筛选计数、房贷、涨跌、时段 | `oracle.json`、`oracle.txt` |
 | 题面/数据指纹 | 6 个指纹 + 联合 key | `identify.txt` |
 | 与公开题包去重 | 对 #9836、#10718 逐文件比对，相同内容文件 0（范围见记录） | `cross-check.txt`、`cross-check.json` |

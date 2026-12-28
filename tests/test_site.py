@@ -211,6 +211,17 @@ def test_v6_charts_and_mortgage_labels(page, base_url):
         expect(page.locator(f'[data-testid="{testid}"]')).to_be_visible()
 
 
+def test_v7_breakpoint_boundary(page, base_url):
+    page.set_viewport_size({"width": 860, "height": 900})
+    goto_listings(page, base_url)
+    expect(page.locator(".site-nav")).to_be_visible()
+    expect(page.locator('[data-testid="mobile-nav"]')).to_be_hidden()
+    page.set_viewport_size({"width": 859, "height": 900})
+    page.wait_for_timeout(100)
+    expect(page.locator(".site-nav")).to_be_hidden()
+    expect(page.locator('[data-testid="mobile-nav"]')).to_be_visible()
+
+
 def test_v7_mobile_responsive_and_filter_drawer(page, base_url):
     page.set_viewport_size({"width": 390, "height": 844})
     goto_home(page, base_url)
@@ -568,6 +579,17 @@ def test_f15_hash_routing_and_back(page, base_url):
     page.wait_for_selector('[data-testid="not-found"]')
     page.goto(base_url + "#/listing/QW-999")
     page.wait_for_selector('[data-testid="not-found"]')
+
+
+def test_f16_skip_link_focuses_main_without_changing_route(page, base_url):
+    goto_listings(page, base_url)
+    page.locator(".skip-link").focus()
+    expect(page.locator(".skip-link")).to_be_focused()
+    page.keyboard.press("Enter")
+    page.wait_for_function("document.activeElement && document.activeElement.id === 'main'")
+    assert page.url.endswith("#/listings")
+    expect(page.locator('[data-testid="result-count"]')).to_be_visible()
+    expect(page.locator('[data-testid="not-found"]')).to_have_count(0)
 
 
 def test_f16_keyboard_dialog_and_focus(page, base_url):
